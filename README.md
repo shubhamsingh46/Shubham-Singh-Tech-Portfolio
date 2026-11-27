@@ -26,7 +26,7 @@ Data Science student with strong leadership experience and a solid technical fou
 **B.Tech – Computer Science & Engineering (Data Science)**  
 Shri Ramdeobaba College of Engineering and Management (RCOEM)  
 📅 2023 – 2027  
-📊 GPA: 8.3  
+📊 GPA: 8.45  
 
 **Higher Secondary Certificate (HSC)**  
 S.D.S.M College  
